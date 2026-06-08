@@ -1,0 +1,13 @@
+[package]
+name = "hanoi_benchmark_project"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "hanoi_bench"
+harness = false
